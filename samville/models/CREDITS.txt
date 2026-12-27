@@ -1,0 +1,1 @@
+Vehicle models: Car Kit by Kenney (www.kenney.nl), CC0 1.0. Optimized copies from the @netforge/asset-library-files npm package.
